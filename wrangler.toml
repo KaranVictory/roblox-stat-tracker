@@ -1,1 +1,12 @@
 
+name = "roblox-stat-tracker"
+main = "src/index.js"
+compatibility_date = "2026-12-12"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "roblox-stats"
+database_id = "여기에_D1_DATABASE_ID"
