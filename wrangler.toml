@@ -9,4 +9,4 @@ crons = ["*/15 * * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "roblox-stats"
-database_id = "여기에_D1_DATABASE_ID"
+database_id = "1b27f54b-e396-41e4-86f4-5688bcb74cb9"
